@@ -1,0 +1,10 @@
+<svg preserveAspectRatio="none" width="100%" height="100%" overflow="visible" style="display: block;" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Canvas" clip-path="url(#clip0_0_377)">
+<path id="Vector" d="M0.91075 7.89687H6.07537V13.0893C6.07537 13.5924 6.48298 14 6.98612 14C7.48925 14 7.89687 13.5924 7.89687 13.0893V7.92463H13.0615C13.5646 7.92463 13.9722 7.51702 13.9722 7.01388C13.9722 6.51075 13.5646 6.10313 13.0615 6.10313H7.89687V0.91075C7.89687 0.407616 7.48925 0 6.98612 0C6.48298 0 6.07537 0.407616 6.07537 0.91075V6.07537H0.91075C0.407616 6.07537 0 6.48298 0 6.98612C0 7.48925 0.407616 7.89687 0.91075 7.89687V7.89687Z" fill="var(--fill-0, #141414)"/>
+</g>
+<defs>
+<clipPath id="clip0_0_377">
+<rect width="14" height="14" fill="white"/>
+</clipPath>
+</defs>
+</svg>
